@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Obscura Entry</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <div class="login-container">
+    <h1>🕯️ Obscura Gate</h1>
+    <form onsubmit="return validateLogin()">
+      <input type="text" id="username" placeholder="Codename" required />
+      <input type="password" id="password" placeholder="Secret Phrase" required />
+      <button type="submit">Enter</button>
+    </form>
+    <p id="error-msg"></p>
+  </div>
+  <script src="login.js"></script>
+</body>
+</html>
