@@ -1,0 +1,80 @@
+<!-- archive/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="/scripts/rank.js"></script>
+  <meta charset="UTF-8">
+  <title>☾ Ancient Archive ☽</title>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=Crimson+Pro&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: url('https://i.imgur.com/FyA1vsC.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #e7dccd;
+      font-family: 'Crimson Pro', serif;
+      margin: 0;
+      padding: 2rem;
+    }
+
+    h1 {
+      text-align: center;
+      font-family: 'IM Fell English SC', serif;
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .bookshelf {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+    }
+
+    .book {
+      width: 160px;
+      height: 220px;
+      background: url('https://i.imgur.com/Wvx1aXk.png') no-repeat center;
+      background-size: cover;
+      border: 2px solid #5c4635;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+      transition: transform 0.3s ease;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .book:hover {
+      transform: scale(1.05);
+    }
+
+    .book-title {
+      position: absolute;
+      bottom: 10px;
+      width: 100%;
+      text-align: center;
+      font-family: 'IM Fell English SC', serif;
+      font-size: 1rem;
+      background: rgba(0,0,0,0.6);
+      color: #f1e8da;
+    }
+  </style>
+</head>
+<body>
+  <div class="bookshelf">
+    <h1>Ancient Archive</h1>
+    <p>Choose your reading:</p>
+
+     <a class="book" href="entries/diary1.html">
+      <div class="book-title">Diary of the Eclipse</div>
+    </a>
+    <a class="book" href="entries/scroll2.html">
+      <div class="book-title">The Red Scroll</div>
+    </a>
+    <a class="book" href="entries/book3.html">
+      <div class="book-title">Visions of the Forgotten</div>
+    </a>
+    <a class="book" href="entries/forbidden.html">
+      <div class="book-title">🔒 Codex Obscura</div>
+    </a>
+  </div>
+</body>
+</html>
